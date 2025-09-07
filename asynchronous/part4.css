@@ -1,0 +1,67 @@
+/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Body Styling */
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Main Container */
+.container {
+  text-align: center;
+  color: white;
+  max-width: 400px;
+  width: 90%;
+}
+
+/* Card Styling */
+.card {
+  background: white;
+  color: #333;
+  padding: 25px;
+  margin-top: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Advice Text */
+#advice {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+/* Button Styling */
+button {
+  background-color: #667eea;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #764ba2;
+}
+
+/* Responsive Design */
+@media (max-width: 500px) {
+  .card {
+    padding: 20px;
+  }
+
+  #advice {
+    font-size: 1rem;
+  }
+}
